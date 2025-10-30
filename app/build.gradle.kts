@@ -15,7 +15,6 @@ android {
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
-// sdfghjkl;' вапролд
     buildTypes {
         release {
             isMinifyEnabled = false
